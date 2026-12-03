@@ -34645,5 +34645,140 @@
         "rolling_mae_7d": 1.2428571428571427
       }
     ]
+  },
+  {
+    "evaluated_on": "2026-12-03",
+    "num_samples": 29,
+    "window_days": 30,
+    "metrics": {
+      "mae": 2.7634,
+      "rmse": 4.1005
+    },
+    "drift": {
+      "drift_detected": true,
+      "baseline_mae": 1.8536,
+      "current_mae": 2.7634,
+      "degradation_pct": 49.08,
+      "threshold_pct": 30.0
+    },
+    "season_metrics": {
+      "peak_rain": null,
+      "wet_season": null,
+      "aug_break": null,
+      "dry_season": {
+        "mae": 2.7634,
+        "rmse": 4.1005
+      }
+    },
+    "rolling_mae_7d": [
+      {
+        "prediction_date": "2026-11-05",
+        "rolling_mae_7d": 2.48
+      },
+      {
+        "prediction_date": "2026-11-06",
+        "rolling_mae_7d": 2.56
+      },
+      {
+        "prediction_date": "2026-11-07",
+        "rolling_mae_7d": 2.384
+      },
+      {
+        "prediction_date": "2026-11-08",
+        "rolling_mae_7d": 2.236666666666667
+      },
+      {
+        "prediction_date": "2026-11-09",
+        "rolling_mae_7d": 3.347142857142857
+      },
+      {
+        "prediction_date": "2026-11-10",
+        "rolling_mae_7d": 4.554285714285714
+      },
+      {
+        "prediction_date": "2026-11-11",
+        "rolling_mae_7d": 4.684285714285714
+      },
+      {
+        "prediction_date": "2026-11-12",
+        "rolling_mae_7d": 5.74
+      },
+      {
+        "prediction_date": "2026-11-13",
+        "rolling_mae_7d": 5.74
+      },
+      {
+        "prediction_date": "2026-11-14",
+        "rolling_mae_7d": 5.764285714285714
+      },
+      {
+        "prediction_date": "2026-11-15",
+        "rolling_mae_7d": 5.79
+      },
+      {
+        "prediction_date": "2026-11-16",
+        "rolling_mae_7d": 4.765714285714286
+      },
+      {
+        "prediction_date": "2026-11-17",
+        "rolling_mae_7d": 3.124285714285714
+      },
+      {
+        "prediction_date": "2026-11-18",
+        "rolling_mae_7d": 2.882857142857143
+      },
+      {
+        "prediction_date": "2026-11-19",
+        "rolling_mae_7d": 1.5657142857142858
+      },
+      {
+        "prediction_date": "2026-11-20",
+        "rolling_mae_7d": 1.317142857142857
+      },
+      {
+        "prediction_date": "2026-11-21",
+        "rolling_mae_7d": 1.2842857142857143
+      },
+      {
+        "prediction_date": "2026-11-22",
+        "rolling_mae_7d": 1.1614285714285715
+      },
+      {
+        "prediction_date": "2026-11-23",
+        "rolling_mae_7d": 0.8742857142857143
+      },
+      {
+        "prediction_date": "2026-11-24",
+        "rolling_mae_7d": 1.0071428571428571
+      },
+      {
+        "prediction_date": "2026-11-25",
+        "rolling_mae_7d": 1.0885714285714285
+      },
+      {
+        "prediction_date": "2026-11-26",
+        "rolling_mae_7d": 1.2842857142857143
+      },
+      {
+        "prediction_date": "2026-11-27",
+        "rolling_mae_7d": 1.162857142857143
+      },
+      {
+        "prediction_date": "2026-11-28",
+        "rolling_mae_7d": 0.9428571428571428
+      },
+      {
+        "prediction_date": "2026-11-29",
+        "rolling_mae_7d": 1.2414285714285713
+      },
+      {
+        "prediction_date": "2026-11-30",
+        "rolling_mae_7d": 1.2428571428571427
+      },
+      {
+        "prediction_date": "2026-12-01",
+        "rolling_mae_7d": 2.287142857142857
+      }
+    ]
   }
 ]
